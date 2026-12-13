@@ -29,7 +29,6 @@
 <p>なお、本基板では、DSPラジオとインターネットラジオは独立して実装可能であり、必ずしも両方を実装する必要はない。</p>
 <p>この基板は、上記のタカチのケースにネジ（M2）止めできる。</p>
 <p>ガーバーデータは、<a  href="https://www.pcbway.com/project/shareproject/Trying_out_all_features_of_XIAO_ESP32S3_SENSE_1fe09987.html">PCBWayのプロジェクト</a>からダウンロード可。</p>
-<p><iframe src="https://hatenablog-parts.com/embed?url=https%3A%2F%2Fwww.pcbway.com%2Fproject%2Fshareproject%2FTrying_out_all_features_of_XIAO_ESP32S3_SENSE_1fe09987.html" title="Trying_out_all_features_of_XIAO_ESP32S3_SENSE - Share Project - PCBWay" class="embed-card embed-webcard" scrolling="no" frameborder="0" style="display: block; width: 100%; height: 155px; max-width: 500px; margin: 10px 0px;" loading="lazy"></iframe><cite class="hatena-citation"><a href="https://www.pcbway.com/project/shareproject/Trying_out_all_features_of_XIAO_ESP32S3_SENSE_1fe09987.html">www.pcbway.com</a></cite></p>
 <p><img src="./20260701150918.jpg" width="1200" height="812" loading="lazy" title="" class="hatena-fotolife" itemprop="image"></p>
 <p><br><strong>制御プログラムの動作概要（下図）</strong></p>
 <p>本機は、DSPラジオとインターネットラジオの２つの動作モードを持つ。起動時はDSPラジオのモードになり、FM放送を受信する。WiFiに接続し、時刻をタイムサーバーから読み込んで設定した後は週間スケジュールに基づいて動作する。</p>
